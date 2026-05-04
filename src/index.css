@@ -1,0 +1,68 @@
+@import '@fontsource/roboto/300.css';
+@import '@fontsource/roboto/400.css';
+@import '@fontsource/roboto/500.css';
+@import '@fontsource/roboto/700.css';
+
+:root {
+  /* Apple / Retrofuturistic Sleek Theme */
+  --torq-bg: #090a0f;
+  --torq-surface: rgba(20, 24, 32, 0.6);
+  --torq-surface-solid: #151a22;
+  --torq-surface-light: rgba(40, 48, 62, 0.4);
+  --torq-primary: #00ffcc;     /* Neon Torq Teal */
+  --torq-secondary: #ff3366;   /* Neon Torq Pink */
+  --torq-text: #f0f2f5;
+  --torq-text-muted: #8b94a0;
+  --torq-border: rgba(255, 255, 255, 0.08);
+  
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  --blur-glass: blur(16px);
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--torq-bg);
+  color: var(--torq-text);
+  overflow-x: hidden;
+  
+  /* Retrofuturistic Grid Background */
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 50px 50px;
+  background-position: center center;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* Custom Scrollbar for dashboard feel */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--torq-surface-light);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--torq-text-muted);
+}
+
+.glass-panel {
+  background: var(--torq-surface);
+  backdrop-filter: var(--blur-glass);
+  -webkit-backdrop-filter: var(--blur-glass);
+  border: 1px solid var(--torq-border);
+  border-radius: 20px;
+  box-shadow: var(--shadow-glass);
+}
